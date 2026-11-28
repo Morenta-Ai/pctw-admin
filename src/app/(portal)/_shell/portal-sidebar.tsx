@@ -18,12 +18,12 @@ export function PortalSidebar() {
   return (
     <Sidebar collapsible="icon">
       <SidebarHeader className="p-4 group-data-[collapsible=icon]:p-2">
-        <Link href="/dashboard" aria-label="ReThread Admin home">
+        <Link href="/dashboard" aria-label="Revive Admin home">
           <AppLogo
             label="Admin"
             className="group-data-[collapsible=icon]:hidden"
           />
-          <AppLogoMark className="hidden size-8 text-base group-data-[collapsible=icon]:inline-flex" />
+          <AppLogoMark className="hidden size-8 group-data-[collapsible=icon]:inline-flex" />
         </Link>
       </SidebarHeader>
       <SidebarContent>

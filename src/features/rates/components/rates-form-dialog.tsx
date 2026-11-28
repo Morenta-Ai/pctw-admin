@@ -48,7 +48,7 @@ const fields: { name: keyof RateValues; label: string; hint: string }[] = [
   {
     name: "clickAndCollectChargeCents",
     label: "Click & collect transport charge",
-    hint: "Added to orders collected from a ReThread point.",
+    hint: "Added to orders collected from a Revive point.",
   },
 ];
 

@@ -45,7 +45,7 @@ export default async function DashboardPage() {
     <>
       <PageHeader
         title={`${greeting(now)}, ${staff.name.split(" ")[0]}`}
-        description={`${formatDate(now)} · today's pickups, collections and orders across the ReThread network.`}
+        description={`${formatDate(now)} · today's pickups, collections and orders across the Revive network.`}
       />
 
       <OverdueBanner count={dashboard.unassignedOverdue} />

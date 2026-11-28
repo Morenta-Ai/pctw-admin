@@ -25,7 +25,7 @@ export default function PortalError({
       <div className="flex flex-col gap-1">
         <h1 className="text-xl font-bold">This page didn&apos;t load</h1>
         <p className="max-w-md text-sm text-muted-foreground">
-          Something went wrong while talking to the ReThread server. Try again,
+          Something went wrong while talking to the Revive server. Try again,
           and if it keeps happening, tell the tech team
           {error.digest ? (
             <>

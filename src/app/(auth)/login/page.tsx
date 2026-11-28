@@ -21,7 +21,7 @@ export default function LoginPage() {
           </h1>
           <p className="text-sidebar-muted-foreground">
             Dispatch collectors, handle marketplace orders and keep rates and
-            impact figures up to date for the whole ReThread network.
+            impact figures up to date for the whole Revive network.
           </p>
         </div>
         <p className="text-xs text-sidebar-muted-foreground">
@@ -42,7 +42,7 @@ export default function LoginPage() {
           <div className="flex flex-col gap-1">
             <h2 className="text-2xl font-bold">Sign in</h2>
             <p className="text-sm text-muted-foreground">
-              Use the email and password from your ReThread admin.
+              Use the email and password from your Revive admin.
             </p>
           </div>
           <Suspense fallback={<LoginFormSkeleton />}>

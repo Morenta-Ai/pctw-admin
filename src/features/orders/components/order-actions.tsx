@@ -98,7 +98,7 @@ export function OrderActions({ order }: { order: OrderDetail }) {
             <DialogHeader>
               <DialogTitle>Cancel {order.id}?</DialogTitle>
               <DialogDescription>
-                The customer is refunded to their ReThread wallet and told by
+                The customer is refunded to their Revive wallet and told by
                 notification. This can&apos;t be undone.
               </DialogDescription>
             </DialogHeader>
