@@ -28,7 +28,7 @@ src/
 ├── app/                     Routes only: pages, layouts, loading and error files, route handlers
 ├── components/
 │   ├── ui/                  shadcn output (Radix). Compose it; avoid editing it.
-│   └── app/                 Shared ReThread widgets: logo, StatusPill, page header, data table …
+│   └── app/                 Shared Revive widgets: logo, StatusPill, page header, data table …
 ├── core/                    No feature knowledge
 │   ├── api/                 ApiClient, ApiError
 │   ├── config/              Validated env

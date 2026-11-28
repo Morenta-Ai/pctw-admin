@@ -102,7 +102,7 @@ export type SerializedApiError = {
 export function errorMessage(error: SerializedApiError | ApiError): string {
   switch (error.code) {
     case ClientErrorCode.network:
-      return "Couldn't reach the ReThread server. Check your connection and try again.";
+      return "Couldn't reach the Revive server. Check your connection and try again.";
     case ClientErrorCode.timeout:
       return "The server took too long to respond. Try again.";
     case ClientErrorCode.badResponse:

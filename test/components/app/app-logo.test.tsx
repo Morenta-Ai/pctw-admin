@@ -7,7 +7,7 @@ describe("AppLogo", () => {
   it("shows the wordmark and the product label", () => {
     render(<AppLogo label="Admin" />);
 
-    expect(screen.getByText("ReThread")).toBeInTheDocument();
+    expect(screen.getByText("Revive")).toBeInTheDocument();
     expect(screen.getByText("Admin")).toBeInTheDocument();
   });
 });

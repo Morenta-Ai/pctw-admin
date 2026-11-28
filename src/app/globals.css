@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * ReThread brand tokens, shared with the user and collector apps
+ * Revive brand tokens, shared with the user and collector apps
  * (see pctw-designs/README.md). shadcn components read the semantic
  * variables below; feature code uses the Tailwind names (bg-primary,
  * text-muted-foreground, bg-lime …), never raw hex values.

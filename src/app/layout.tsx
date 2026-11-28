@@ -26,11 +26,10 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "ReThread Admin",
-    template: "%s · ReThread Admin",
+    default: "Revive Admin",
+    template: "%s · Revive Admin",
   },
-  description:
-    "Dispatch, orders, rates and accounts for the ReThread platform.",
+  description: "Dispatch, orders, rates and accounts for the Revive platform.",
   robots: { index: false, follow: false },
 };
 

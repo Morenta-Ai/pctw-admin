@@ -86,7 +86,7 @@ export function AccountStatusDialog({
             </DialogTitle>
             <DialogDescription>
               {suspended
-                ? "They can use ReThread again straight away."
+                ? "They can use Revive again straight away."
                 : consequence}
             </DialogDescription>
           </DialogHeader>

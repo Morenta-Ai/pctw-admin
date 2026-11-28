@@ -30,7 +30,7 @@ export default async function DonationsPage() {
     <>
       <PageHeader
         title="Donations"
-        description="Social activity campaigns customers can donate their ReThread earnings to."
+        description="Social activity campaigns customers can donate their Revive earnings to."
         actions={<ProjectDialog today={today} />}
       />
       {projects.length === 0 ? (

@@ -1,21 +1,29 @@
+import Image from "next/image";
+
 import { cn } from "@/lib/utils";
 
-/** The lime "R" tile on its own, matching the apps' logo mark. */
+/** The Revive "RF" mark on a light tile, matching the apps' icon. */
 export function AppLogoMark({ className }: { className?: string }) {
   return (
     <span
       aria-hidden
       className={cn(
-        "inline-flex size-10 shrink-0 items-center justify-center rounded-lg bg-lime font-heading text-xl font-extrabold text-lime-foreground",
+        "inline-flex size-10 shrink-0 items-center justify-center rounded-lg bg-white p-1",
         className,
       )}
     >
-      R
+      <Image
+        src="/brand/revive-mark.png"
+        alt=""
+        width={160}
+        height={156}
+        className="size-full object-contain"
+      />
     </span>
   );
 }
 
-/** Lime "R" tile, then "ReThread" over the product label. Drawn for navy. */
+/** The Revive mark, then "Revive" over the product label. Drawn for navy. */
 export function AppLogo({
   label = "Admin",
   className,
@@ -28,7 +36,7 @@ export function AppLogo({
       <AppLogoMark />
       <span className="flex flex-col leading-tight">
         <span className="font-heading text-lg font-bold text-white">
-          ReThread
+          Revive
         </span>
         <span className="text-[11px] font-bold tracking-[0.15em] text-lime uppercase">
           {label}

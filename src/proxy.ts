@@ -76,6 +76,6 @@ export const config = {
   // Everything except Next's assets, the app icon and the public sign-in
   // page's static files.
   matcher: [
-    "/((?!_next/static|_next/image|icon.svg|favicon.ico|robots.txt).*)",
+    "/((?!_next/static|_next/image|icon.png|apple-icon.png|brand/|favicon.ico|robots.txt).*)",
   ],
 };

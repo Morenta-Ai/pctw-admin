@@ -5,7 +5,7 @@ import { fulfilmentLabels } from "@/features/orders/data/order-status";
 
 /** Where every marketplace parcel leaves from. */
 const SENDER = {
-  name: "ReThread Central Hub",
+  name: "Revive Central Hub",
   address: "Peliyagoda, Western Province",
   phone: "011 750 0500",
 };
@@ -20,7 +20,7 @@ export function Waybill({ order }: { order: OrderDetail }) {
         <div className="flex items-center gap-3">
           <AppLogoMark className="print:border print:border-black" />
           <div className="flex flex-col leading-tight">
-            <span className="font-heading text-xl font-bold">ReThread</span>
+            <span className="font-heading text-xl font-bold">Revive</span>
             <span className="text-xs font-semibold tracking-[0.2em] uppercase">
               Rejuvenated garments
             </span>
@@ -95,7 +95,7 @@ export function Waybill({ order }: { order: OrderDetail }) {
       </table>
 
       <section className="grid grid-cols-2 gap-10 pt-6 text-sm">
-        <Signature label="Handed over by (ReThread)" />
+        <Signature label="Handed over by (Revive)" />
         <Signature
           label={
             order.vendor ? "Received by (vendor)" : "Received by (customer)"

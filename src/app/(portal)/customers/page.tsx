@@ -42,7 +42,7 @@ export default async function CustomersPage({
     <>
       <PageHeader
         title="Customers"
-        description="People who recycle with the ReThread app: their pickups, earnings and wallet."
+        description="People who recycle with the Revive app: their pickups, earnings and wallet."
       />
       <Card>
         <CardContent>

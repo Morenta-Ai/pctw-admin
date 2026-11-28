@@ -38,7 +38,7 @@ export function RedemptionActions({ redemption }: { redemption: Redemption }) {
           </Button>
         }
         title={`Mark ${who} transfer as paid`}
-        description="Make the transfer from the ReThread account first, then enter the bank's reference. The customer is told it's on the way."
+        description="Make the transfer from the Revive account first, then enter the bank's reference. The customer is told it's on the way."
         field={{
           name: "reference",
           label: "Bank reference",

@@ -74,7 +74,7 @@ export default async function OrderPage({ params }: PageProps<"/orders/[id]">) {
           <p className="text-sm text-muted-foreground">
             {fulfilmentLabels[order.fulfilmentType]} · placed{" "}
             {formatDateTime(order.createdAt)} · paid by{" "}
-            {order.paymentMethod === "wallet" ? "ReThread wallet" : "card"}
+            {order.paymentMethod === "wallet" ? "Revive wallet" : "card"}
           </p>
         </div>
         <OrderActions order={order} />

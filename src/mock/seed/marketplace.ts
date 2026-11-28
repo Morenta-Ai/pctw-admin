@@ -15,12 +15,12 @@ const MINUTE = 60_000;
 export const seedVendors = (): MockVendor[] => [
   {
     id: "vnd_nugegoda",
-    name: "ReThread Point – Nugegoda",
+    name: "Revive Point – Nugegoda",
     address: "88 High Level Rd, Nugegoda",
   },
   {
     id: "vnd_kollupitiya",
-    name: "ReThread Point – Kollupitiya",
+    name: "Revive Point – Kollupitiya",
     address: "21 Duplication Rd, Colombo 03",
   },
 ];

@@ -1,6 +1,6 @@
-# ReThread Admin & Call Centre portal
+# Revive Admin & Call Centre portal
 
-Web portal for ReThread call-centre staff and admins, part of the PCTW (Post-Consumer Textile Waste)
+Web portal for Revive call-centre staff and admins, part of the PCTW (Post-Consumer Textile Waste)
 platform. It covers module 3 of the project proposal:
 
 - **Dispatch & logistics:** live map of collectors and pending pickups, manual assignment, marketplace
@@ -110,7 +110,7 @@ without it, offers wait for a real collector app.
   `POST /admin/auth/set-password`, but the portal has no page for it yet
 - Real-time updates over WebSockets (the live map, bell and badges poll instead)
 - Reports and CSV export, an audit log, hub management, dark mode
-- A designed admin portal: the UI follows the ReThread brand; there is no admin design in pctw-designs yet
+- A designed admin portal: the UI follows the Revive brand; there is no admin design in pctw-designs yet
 
 ## Docs
 
