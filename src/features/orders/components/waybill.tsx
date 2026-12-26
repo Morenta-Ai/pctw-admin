@@ -7,7 +7,7 @@ import { fulfilmentLabels } from "@/features/orders/data/order-status";
 const SENDER = {
   name: "Revive Central Hub",
   address: "Peliyagoda, Western Province",
-  phone: "011 750 0500",
+  phone: "071 960 6645",
 };
 
 /** A one-page waybill for the courier or the click & collect point. */
