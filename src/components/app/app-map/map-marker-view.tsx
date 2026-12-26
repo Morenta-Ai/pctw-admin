@@ -14,7 +14,7 @@ const styles: Record<MarkerKind, string> = {
   hub: "bg-primary text-white border-white rounded-md",
 };
 
-/** One marker's look, shared by the Google map and the drawn map. */
+/** One marker's look, shared by all three maps. */
 export function MapMarkerView({
   kind,
   selected,

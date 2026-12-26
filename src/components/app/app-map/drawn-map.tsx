@@ -1,12 +1,11 @@
 "use client";
 
-import { Maximize2, Minus, Plus } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
-import { Button } from "@/components/ui/button";
 import { boundsOf, type Bounds, type LatLng } from "@/core/geo";
 
 import { coastline, colomboBounds, placeLabels } from "./colombo";
+import { MapControls } from "./map-controls";
 import { MapMarkerView } from "./map-marker-view";
 import { focusOf } from "./focus";
 import type { MapLine, MapMarker } from "./types";
@@ -14,9 +13,9 @@ import type { MapLine, MapMarker } from "./types";
 const MAX_ZOOM = 4;
 
 /**
- * A drawn map of Colombo for when there's no Google Maps key, the same
- * fallback rule as the collector app's AppMap. Real coordinates, simple
- * equirectangular projection, zoom buttons and follow-the-selection.
+ * A drawn map of Colombo for when the street map can't load. Real
+ * coordinates, simple equirectangular projection, zoom buttons and
+ * follow-the-selection.
  */
 export function DrawnMap({
   markers,
@@ -150,36 +149,15 @@ export function DrawnMap({
         );
       })}
 
-      <div className="absolute top-3 right-3 z-30 flex flex-col gap-1">
-        <Button
-          size="icon"
-          variant="outline"
-          aria-label="Zoom in"
-          disabled={zoom >= MAX_ZOOM}
-          onClick={() => setZoom((z) => Math.min(MAX_ZOOM, z * 1.6))}
-        >
-          <Plus />
-        </Button>
-        <Button
-          size="icon"
-          variant="outline"
-          aria-label="Zoom out"
-          disabled={zoom <= 1}
-          onClick={() => setZoom((z) => Math.max(1, z / 1.6))}
-        >
-          <Minus />
-        </Button>
-        <Button
-          size="icon"
-          variant="outline"
-          aria-label="Show everything"
-          onClick={() => setZoom(1)}
-        >
-          <Maximize2 />
-        </Button>
-      </div>
+      <MapControls
+        canZoomIn={zoom < MAX_ZOOM}
+        canZoomOut={zoom > 1}
+        onZoomIn={() => setZoom((z) => Math.min(MAX_ZOOM, z * 1.6))}
+        onZoomOut={() => setZoom((z) => Math.max(1, z / 1.6))}
+        onShowAll={() => setZoom(1)}
+      />
       <p className="absolute right-3 bottom-3 z-30 rounded-md bg-card/90 px-2 py-1 text-[11px] text-muted-foreground">
-        Drawn map · add a Google Maps key for streets
+        Simple map · the street map couldn&apos;t load
       </p>
     </div>
   );

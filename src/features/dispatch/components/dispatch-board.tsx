@@ -572,7 +572,7 @@ function Legend() {
     ["bg-primary", "Collector"],
   ] as const;
   return (
-    <div className="absolute bottom-3 left-3 z-30 flex flex-wrap gap-3 rounded-md bg-card/90 px-3 py-1.5 text-[11px] font-medium">
+    <div className="absolute bottom-8 left-3 z-30 flex flex-wrap gap-3 rounded-md bg-card/90 px-3 py-1.5 text-[11px] font-medium">
       {items.map(([color, label]) => (
         <span key={label} className="flex items-center gap-1.5">
           <span className={cn("size-2.5 rounded-sm", color)} />
