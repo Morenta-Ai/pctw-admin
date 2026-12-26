@@ -35,7 +35,8 @@ test("an admin adds a product with a photo, then hides it from the list", async 
     mimeType: "image/png",
     buffer: png,
   });
-  await expect(page.getByText("Cover")).toBeVisible();
+  // Exact: in December the list behind it reads "21 DecOversized Flannel Shirt".
+  await expect(page.getByText("Cover", { exact: true })).toBeVisible();
 
   await page.getByRole("button", { name: "Add product" }).click();
   // Wait on the navigation, not the toast: CI can be slow enough to miss it.
